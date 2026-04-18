@@ -1,0 +1,16 @@
+# node modules
+node_modules/
+client/node_modules/
+server/node_modules/
+server/ca.pem
+
+# env files
+.env
+
+# logs
+logs
+*.log
+
+# system files
+.DS_Store
+Thumbs.db
